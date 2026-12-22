@@ -1,0 +1,51 @@
+{
+  "name": "dsh-finder-look",
+  "version": "1.0.1",
+  "private": false,
+  "type": "module",
+  "description": "访达风格 UI 增强：左侧栏/内容区配色与透明度对齐 macOS Finder，侧栏图标统一访达蓝，回显行分组彩色显示，并带展开/收纳按钮。",
+  "author": "dongyan",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Blues-Z/dsh-finder-look.git"
+  },
+  "homepage": "https://github.com/Blues-Z/dsh-finder-look#readme",
+  "icon": "./icon.svg",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "finder",
+    "macos",
+    "theme",
+    "ui"
+  ],
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "docs",
+    "locale"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.1 <0.4.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}
