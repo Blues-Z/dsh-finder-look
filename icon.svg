@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#374357"/>
+      <stop offset="1" stop-color="#0f131a"/>
+    </linearGradient>
+    <linearGradient id="folder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#93C8FF"/>
+      <stop offset="1" stop-color="#0A84FF"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".16"/>
+      <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#bg)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="14.25" fill="none" stroke="#5A6A82" stroke-opacity=".45" stroke-width="1.5"/>
+  <rect x="2.75" y="2.75" width="58.5" height="26" rx="14" fill="url(#shine)"/>
+  <path d="M12 8h12a4 4 0 0 1 4 4v40a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4V12a4 4 0 0 1 4-4Z" fill="#232C3A"/>
+  <path d="M26 8h2v48h-2z" fill="#0A84FF" opacity=".22"/>
+  <circle cx="15.5" cy="21" r="2.5" fill="#d47e83"/>
+  <circle cx="15.5" cy="30" r="2.5" fill="#a1c281"/>
+  <circle cx="15.5" cy="39" r="2.5" fill="#82b7ef"/>
+  <rect x="31" y="9" width="25" height="46" rx="5.5" fill="#1B222C"/>
+  <path d="M34.4 24.6h6.1l2.7 2.7h8.3c1.35 0 2.4 1.05 2.4 2.4v10.7c0 1.35-1.05 2.4-2.4 2.4H34.4c-1.35 0-2.4-1.05-2.4-2.4V27c0-1.35 1.05-2.4 2.4-2.4Z" fill="none" stroke="url(#folder)" stroke-width="2.3" stroke-linejoin="round"/>
+  <path d="M36.6 35.6h9.4" stroke="#AEB8C7" stroke-width="2.1" stroke-linecap="round"/>
+  <path d="M48.6 17.2l1.15 3.05 3.05 1.15-3.05 1.15-1.15 3.05-1.15-3.05-3.05-1.15 3.05-1.15 1.15-3.05Z" fill="#e4c88e"/>
+</svg>
